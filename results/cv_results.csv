@@ -1,0 +1,4 @@
+Model,CV_ROC_AUC,Std,CV_F1,CV_Accuracy,CV_Recall
+Logistic Regression,0.846,0.0124,0.6291,0.7494,0.8013
+Random Forest,0.8371,0.0102,0.6181,0.79,0.6408
+Gradient Boosting,0.848,0.0112,0.6309,0.7565,0.7846

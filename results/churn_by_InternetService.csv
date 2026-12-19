@@ -1,0 +1,4 @@
+InternetService,customers,churned,churn_rate,avg_monthly,revenue_at_risk
+DSL,2421,459,18.96,58.1,22529.199999999997
+Fiber optic,3096,1297,41.89,91.5,114300.05
+No,1526,113,7.4,21.08,2301.6

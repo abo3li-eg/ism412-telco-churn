@@ -1,0 +1,44 @@
+feature,coefficient,odds_ratio
+InternetService_Fiber optic,0.7025,2.019
+Contract_Month-to-month,0.6249,1.868
+TotalCharges,0.4841,1.623
+PaperlessBilling_Yes,0.3345,1.397
+StreamingCount,0.2855,1.33
+ServiceCount,0.2471,1.28
+PaymentMethod_Electronic check,0.2171,1.242
+OnlineSecurity_No,0.1789,1.196
+SeniorCitizen_Yes,0.1508,1.163
+TechSupport_No,0.1462,1.157
+MultipleLines_Yes,0.0676,1.07
+OnlineBackup_No,0.0484,1.05
+gender_Male,0.0308,1.031
+Partner_Yes,0.0188,1.019
+StreamingMovies_Yes,0.0172,1.017
+StreamingTV_Yes,0.0043,1.004
+DeviceProtection_Yes,-0.0073,0.993
+DeviceProtection_No,-0.0089,0.991
+StreamingTV_No,-0.0204,0.98
+StreamingMovies_No,-0.0333,0.967
+ProtectionCount,-0.0502,0.951
+OnlineBackup_Yes,-0.0645,0.938
+Contract_One year,-0.1033,0.902
+PhoneService_Yes,-0.1135,0.893
+PaymentMethod_Mailed check,-0.1313,0.877
+TechSupport_Yes,-0.1623,0.85
+MultipleLines_No phone service,-0.1719,0.842
+MultipleLines_No,-0.1811,0.834
+PaymentMethod_Credit card (automatic),-0.1843,0.832
+PaymentMethod_Bank transfer (automatic),-0.1868,0.83
+OnlineSecurity_Yes,-0.1951,0.823
+Dependents_Yes,-0.2308,0.794
+DeviceProtection_No internet service,-0.2692,0.764
+StreamingMovies_No internet service,-0.2692,0.764
+InternetService_No,-0.2692,0.764
+TechSupport_No internet service,-0.2692,0.764
+StreamingTV_No internet service,-0.2692,0.764
+OnlineSecurity_No internet service,-0.2692,0.764
+OnlineBackup_No internet service,-0.2692,0.764
+InternetService_DSL,-0.7187,0.487
+MonthlyCharges,-0.7864,0.455
+Contract_Two year,-0.8069,0.446
+tenure,-1.1514,0.316

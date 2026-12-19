@@ -1,0 +1,6 @@
+,tenure,MonthlyCharges,TotalCharges,ServiceCount,ChurnFlag
+tenure,1.0,0.248,0.826,0.524,-0.352
+MonthlyCharges,0.248,1.0,0.651,0.802,0.193
+TotalCharges,0.826,0.651,1.0,0.796,-0.198
+ServiceCount,0.524,0.802,0.796,1.0,-0.067
+ChurnFlag,-0.352,0.193,-0.198,-0.067,1.0

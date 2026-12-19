@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Power BI temporary files
+~$*.pbix
+*.pbix.tmp
+
+# NOTE: the data files are intentionally tracked so the repository is reproducible

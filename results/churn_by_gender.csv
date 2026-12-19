@@ -1,0 +1,3 @@
+gender,customers,churned,churn_rate,avg_monthly,revenue_at_risk
+Female,3488,939,26.92,65.2,70248.55
+Male,3555,930,26.16,64.33,68882.3

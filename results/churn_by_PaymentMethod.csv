@@ -1,0 +1,5 @@
+PaymentMethod,customers,churned,churn_rate,avg_monthly,revenue_at_risk
+Bank transfer (automatic),1544,258,16.71,67.19,20091.899999999998
+Credit card (automatic),1522,232,15.24,66.51,17946.6
+Electronic check,2365,1071,45.29,76.26,84288.75
+Mailed check,1612,308,19.11,43.92,16803.6
