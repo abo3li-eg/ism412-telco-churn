@@ -4,7 +4,7 @@ ISM 412 Business Intelligence practical project
 
 Predicting which telecom customers are about to leave, and what the company can do about it.
 
-**Ahmed Ali Ahmed Abdelmohsen** — ID 202204931
+**Ahmed Ali Ahmed Abdelmohsen**
 Faculty of Computers and Information, Information Systems Department, October 6 University
 Course: ISM 412 — Business Intelligence
 
