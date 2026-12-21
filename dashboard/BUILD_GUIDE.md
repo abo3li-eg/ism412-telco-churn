@@ -28,5 +28,5 @@ Data pane → `Dim_TenureBand` → select `TenureBand` → **Column tools → So
 ## Status
 
 The data model, measures and layout are complete and the numbers are verified against the notebooks.
-The `.pbix` file itself has not been built — Power BI Desktop needs Windows and this project was prepared
-without one. `dashboard_design.png` is the dashboard the team built in Power BI.
+The dashboard was built in Power BI Desktop by the team on a Windows machine, and `dashboard_design.png`
+is the captured page.
