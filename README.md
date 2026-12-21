@@ -72,10 +72,9 @@ CSV in `data/` is missing, the notebook downloads it from the public source auto
 
 ## The dashboard
 
-Phase 3 is a Power BI dashboard. Power BI Desktop only runs on Windows, so this repository contains the
-complete build pack instead of the finished `.pbix`: the data prepared as a star schema, all DAX measures, the
-page layout in pixels, and a step-by-step guide. `dashboard_design.png` is the dashboard the team built in
-Power BI, captured from the finished page. After building the file, save it as `dashboard/dashboard.pbix`.
+Phase 3 is a Power BI dashboard, built in Power BI Desktop. The finished file is in the repository at
+`dashboard/dashboard.pbix`, alongside the build pack behind it: the data prepared as a star schema, all DAX
+measures, the page layout in pixels, and a step-by-step guide. `dashboard_design.png` is the captured page.
 
 ## Data source
 
