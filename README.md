@@ -47,6 +47,7 @@ limited budget on the right people instead of discounting everyone.
 │   ├── powerbi_data/                 4 CSV files for the star schema
 │   ├── DAX_measures.md               all 13 measures, copy-paste ready
 │   ├── BUILD_GUIDE.md                how to build the .pbix, step by step
+│   ├── dashboard.pbix                the finished Power BI dashboard file
 │   └── dashboard_design.png          the dashboard built in Power BI
 ├── docs/
 │   ├── ISM412-BI-Project-Report.pdf       full documentation (Phases 1-5)
