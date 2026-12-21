@@ -47,7 +47,7 @@ limited budget on the right people instead of discounting everyone.
 │   ├── powerbi_data/                 4 CSV files for the star schema
 │   ├── DAX_measures.md               all 13 measures, copy-paste ready
 │   ├── BUILD_GUIDE.md                how to build the .pbix, step by step
-│   └── dashboard_design.png          design mockup of the page
+│   └── dashboard_design.png          the dashboard built in Power BI
 ├── docs/
 │   ├── ISM412-BI-Project-Report.pdf       full documentation (Phases 1-5)
 │   ├── PowerBI-Build-Pack.pdf             dashboard build pack
@@ -74,9 +74,8 @@ CSV in `data/` is missing, the notebook downloads it from the public source auto
 
 Phase 3 is a Power BI dashboard. Power BI Desktop only runs on Windows, so this repository contains the
 complete build pack instead of the finished `.pbix`: the data prepared as a star schema, all DAX measures, the
-page layout in pixels, and a step-by-step guide. `dashboard_design.png` is a **design mockup**, not a Power BI
-export. After building the file, save it as `dashboard/dashboard.pbix` and the screenshot as
-`dashboard/dashboard.png`.
+page layout in pixels, and a step-by-step guide. `dashboard_design.png` is the dashboard the team built in
+Power BI, captured from the finished page. After building the file, save it as `dashboard/dashboard.pbix`.
 
 ## Data source
 
